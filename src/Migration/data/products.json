@@ -1,0 +1,25 @@
+[
+  {"category":"Laptops","name":"Asus Vivobook","price":1500,"created_at":"2025-08-01 12:00:00"},
+  {"category":"Laptops","name":"HP Pavilion","price":2000,"created_at":"2025-08-02 12:00:00"},
+  {"category":"Laptops","name":"Dell XPS 13","price":2200,"created_at":"2025-08-06 12:00:00"},
+  {"category":"Laptops","name":"MacBook Air","price":2500,"created_at":"2025-08-07 12:00:00"},
+  {"category":"Laptops","name":"Lenovo ThinkPad","price":1800,"created_at":"2025-08-08 12:00:00"},
+
+  {"category":"Smartphones","name":"iPhone 14","price":4000,"created_at":"2025-08-03 12:00:00"},
+  {"category":"Smartphones","name":"Samsung S23","price":3500,"created_at":"2025-08-04 12:00:00"},
+  {"category":"Smartphones","name":"Google Pixel 8","price":3000,"created_at":"2025-08-07 12:00:00"},
+  {"category":"Smartphones","name":"OnePlus 12","price":3200,"created_at":"2025-08-08 12:00:00"},
+  {"category":"Smartphones","name":"Xiaomi 14 Pro","price":2800,"created_at":"2025-08-09 12:00:00"},
+
+  {"category":"Tablets","name":"iPad Air","price":3000,"created_at":"2025-08-05 12:00:00"},
+  {"category":"Tablets","name":"Samsung Galaxy Tab S9","price":2800,"created_at":"2025-08-08 12:00:00"},
+  {"category":"Tablets","name":"Lenovo Tab P12","price":2600,"created_at":"2025-08-10 12:00:00"},
+  {"category":"Tablets","name":"Huawei MatePad","price":2700,"created_at":"2025-08-11 12:00:00"},
+  {"category":"Tablets","name":"Microsoft Surface Go","price":3100,"created_at":"2025-08-12 12:00:00"},
+
+  {"category":"Monitors","name":"LG UltraGear","price":700,"created_at":"2025-08-09 12:00:00"},
+  {"category":"Monitors","name":"Dell UltraSharp","price":800,"created_at":"2025-08-10 12:00:00"},
+  {"category":"Monitors","name":"Samsung Odyssey","price":750,"created_at":"2025-08-11 12:00:00"},
+  {"category":"Monitors","name":"ASUS ProArt","price":850,"created_at":"2025-08-12 12:00:00"},
+  {"category":"Headphones","name":"Sony WH-1000XM5","price":350,"created_at":"2025-08-11 12:00:00"}
+]
